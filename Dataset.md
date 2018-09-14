@@ -13,5 +13,5 @@ cp /tmp/S2A_MSIL2A_20170705T105031_N0205_R051_T32VNM_20170705T105026.SAFE/GRANUL
 ## eu-dem
 
 ```
-gdal_translate -of GTiff -projwin 9.7 60.5 11.9 59.4 -projwin_srs EPSG:4326 eu_dem_v11_E40N40.TIF eu_dem_sample.tif
+gdal_translate -of GTiff -projwin 9 61 12 59 -projwin_srs EPSG:4326 eu_dem_v11_E40N40.TIF eu_dem_sample.tif
 ```
